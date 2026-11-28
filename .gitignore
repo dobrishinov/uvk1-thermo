@@ -1,0 +1,10 @@
+# build outputs (Thermo.app goes to the Releases page)
+*.app
+*.elf
+*.bin
+*.map
+*_assets.h
+*_assets.bin
+__pycache__/
+tests/screens.tmp.json
+tools/doc/screens.json

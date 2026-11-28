@@ -1,0 +1,14 @@
+Thermo, an overlay app for the F4HWN firmware (Quansheng UV-K1 / UV-K5 V3)
+Copyright 2026 Georgi Dobrishinov
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes, in sdk/, the overlay-app SDK of the F4HWN firmware
+(app_api.h, app_overlay.h, pack_app.py, app_assets.py), Apache License 2.0:
+
+  https://github.com/armel/uv-k1-k5v3-firmware-custom
+  (commit 11035b83d3f465c530c8c3e4db8d7b5b95452c27, F4HWN v7.0.0)
+
+The F4HWN firmware is the work of Armel / F4HWN, muzkr and contributors,
+building on the open-source UV-K5 firmware by Dual Tachyon and the custom
+firmware by Egzumer. See the firmware's own NOTICE for its attributions.

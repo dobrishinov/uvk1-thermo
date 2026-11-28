@@ -1,0 +1,7 @@
+# bash and Python scripts must keep LF line ends, also in Windows clones
+*.sh text eol=lf
+*.py text eol=lf
+*.c  text eol=lf
+*.h  text eol=lf
+*.ld text eol=lf
+*.png binary
