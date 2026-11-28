@@ -37,8 +37,12 @@ room, the case lag (10 min), the warm-up and a warm / cold start (fading with 28
 
 ## Open items
 
-1. Test on a radio of each kind against a good thermometer (steady room, after 2 h; a warm start;
-   outdoors).
-2. Push the repository, create the Release with `Thermo.app` and `TSCal.app`.
-3. Ideas: a draught / wind correction is not possible without another sensor; an hourly MIN/MAX
+1. Published: github.com/dobrishinov/uvk1-thermo (public), Release `v1.1` with `Thermo-1.1.app`
+   and `TSCal-1.0.app`; the GitHub check (build + test against uvk1-app-bench) is green.
+2. Test on a radio of each kind against a good thermometer (steady room, after 2 h; a warm start;
+   outdoors; while charging, which is not measured yet).
+3. Thermo's code is 4036 bytes and not padded to 4096. The F4HWN loader refused a 4008-byte app
+   (the KChat suite pads its apps for that): if Thermo 1.1 is ever refused with "APP ERROR / REINSTALL
+   APP", pad it as the suite does (`objcopy --pad-to=$((APP_VMA + 4096))` in build.sh).
+4. Ideas: a draught / wind correction is not possible without another sensor; an hourly MIN/MAX
    log would need stack room.
