@@ -183,4 +183,4 @@ room and compares the screens with `tests/golden-1.1.json`. `node tools/doc/capt
 
 Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The app is built against the overlay-app SDK of the F4HWN firmware, which is included in `sdk/`.
 
-The screenshots were made with the app running in the [UV-K1 app bench](https://github.com/dobrishinov/uvk1-app-bench), a browser emulator for F4HWN overlay apps. Try Thermo there without a radio: [the bench online](https://dobrishinov.github.io/uvk1-app-bench/), install `Thermo.app`, and set the room in the Sensors tab.
+The screenshots were made with the app running in the [UV-K1 app bench](https://github.com/dobrishinov/uvk1-app-bench), a browser emulator for F4HWN overlay apps. Try Thermo there without a radio: [the bench online](https://dobrishinov.github.io/uvk1-app-bench/), Apps -> Add an app -> Community -> Thermo (or install `Thermo.app`), and set the room in the Sensors tab.
